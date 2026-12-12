@@ -11329,6 +11329,7 @@ output "actions" {
       SearchAssets = "glue:SearchAssets"
       SearchTables = "glue:SearchTables"
       SendFeedback = "glue:SendFeedback"
+      SendMetadata = "glue:SendMetadata"
       SendRecipeAction = "glue:SendRecipeAction"
       StartBlueprintRun = "glue:StartBlueprintRun"
       StartColumnStatisticsTaskRun = "glue:StartColumnStatisticsTaskRun"
