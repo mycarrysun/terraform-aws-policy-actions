@@ -2228,6 +2228,8 @@ output "actions" {
       GetOffer = "aws-marketplace:GetOffer"
       GetOfferSet = "aws-marketplace:GetOfferSet"
       GetOfferTerms = "aws-marketplace:GetOfferTerms"
+      GetPrincipalOffer = "aws-marketplace:GetPrincipalOffer"
+      GetPrincipalOfferTerms = "aws-marketplace:GetPrincipalOfferTerms"
       GetProduct = "aws-marketplace:GetProduct"
       GetResourcePolicy = "aws-marketplace:GetResourcePolicy"
       GetSellerDashboard = "aws-marketplace:GetSellerDashboard"
@@ -13052,6 +13054,7 @@ output "actions" {
       DeleteDataset = "iotsitewise:DeleteDataset"
       DeleteGateway = "iotsitewise:DeleteGateway"
       DeletePipeline = "iotsitewise:DeletePipeline"
+      DeletePipelineExecutionArtifacts = "iotsitewise:DeletePipelineExecutionArtifacts"
       DeletePortal = "iotsitewise:DeletePortal"
       DeleteProject = "iotsitewise:DeleteProject"
       DeleteTask = "iotsitewise:DeleteTask"
@@ -13140,6 +13143,7 @@ output "actions" {
       PutDefaultEncryptionConfiguration = "iotsitewise:PutDefaultEncryptionConfiguration"
       PutLoggingOptions = "iotsitewise:PutLoggingOptions"
       PutStorageConfiguration = "iotsitewise:PutStorageConfiguration"
+      RedrivePipelineExecution = "iotsitewise:RedrivePipelineExecution"
       StartPipelineExecution = "iotsitewise:StartPipelineExecution"
       StartQuery = "iotsitewise:StartQuery"
       StartSearch = "iotsitewise:StartSearch"
@@ -16981,6 +16985,7 @@ output "actions" {
       UpdateWorkflow = "omics:UpdateWorkflow"
       UpdateWorkflowVersion = "omics:UpdateWorkflowVersion"
       UploadReadSetPart = "omics:UploadReadSetPart"
+      UseConfiguration = "omics:UseConfiguration"
     }
     one = {
       AllActions = "one:*"
