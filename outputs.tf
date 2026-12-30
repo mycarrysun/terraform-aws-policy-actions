@@ -8172,6 +8172,7 @@ output "actions" {
       UntagResource = "dsql:UntagResource"
       UpdateCluster = "dsql:UpdateCluster"
       UpdateClusterRecoveryConfiguration = "dsql:UpdateClusterRecoveryConfiguration"
+      UpdateClusterVersions = "dsql:UpdateClusterVersions"
       UpdateStream = "dsql:UpdateStream"
     }
     dynamodb = {
@@ -25431,6 +25432,7 @@ output "actions" {
       ModifyStreamingProperties = "workspaces:ModifyStreamingProperties"
       ModifyWorkspaceAccessProperties = "workspaces:ModifyWorkspaceAccessProperties"
       ModifyWorkspaceCreationProperties = "workspaces:ModifyWorkspaceCreationProperties"
+      ModifyWorkspaceIamProperties = "workspaces:ModifyWorkspaceIamProperties"
       ModifyWorkspaceProperties = "workspaces:ModifyWorkspaceProperties"
       ModifyWorkspaceState = "workspaces:ModifyWorkspaceState"
       Personalization = "workspaces:Personalization"
