@@ -14576,6 +14576,7 @@ output "actions" {
       AttachInstancesToLoadBalancer = "lightsail:AttachInstancesToLoadBalancer"
       AttachLoadBalancerTlsCertificate = "lightsail:AttachLoadBalancerTlsCertificate"
       AttachStaticIp = "lightsail:AttachStaticIp"
+      CheckSubdomainAvailability = "lightsail:CheckSubdomainAvailability"
       CloseInstancePublicPorts = "lightsail:CloseInstancePublicPorts"
       CopySnapshot = "lightsail:CopySnapshot"
       CreateBucket = "lightsail:CreateBucket"
@@ -14602,6 +14603,7 @@ output "actions" {
       CreateRelationalDatabase = "lightsail:CreateRelationalDatabase"
       CreateRelationalDatabaseFromSnapshot = "lightsail:CreateRelationalDatabaseFromSnapshot"
       CreateRelationalDatabaseSnapshot = "lightsail:CreateRelationalDatabaseSnapshot"
+      CreateSubdomain = "lightsail:CreateSubdomain"
       DeleteAlarm = "lightsail:DeleteAlarm"
       DeleteAutoSnapshot = "lightsail:DeleteAutoSnapshot"
       DeleteBucket = "lightsail:DeleteBucket"
@@ -14623,6 +14625,7 @@ output "actions" {
       DeleteLoadBalancerTlsCertificate = "lightsail:DeleteLoadBalancerTlsCertificate"
       DeleteRelationalDatabase = "lightsail:DeleteRelationalDatabase"
       DeleteRelationalDatabaseSnapshot = "lightsail:DeleteRelationalDatabaseSnapshot"
+      DeleteSubdomain = "lightsail:DeleteSubdomain"
       DetachCertificateFromDistribution = "lightsail:DetachCertificateFromDistribution"
       DetachDisk = "lightsail:DetachDisk"
       DetachInstancesFromLoadBalancer = "lightsail:DetachInstancesFromLoadBalancer"
@@ -14696,6 +14699,7 @@ output "actions" {
       GetSetupHistory = "lightsail:GetSetupHistory"
       GetStaticIp = "lightsail:GetStaticIp"
       GetStaticIps = "lightsail:GetStaticIps"
+      GetSubdomains = "lightsail:GetSubdomains"
       ImportKeyPair = "lightsail:ImportKeyPair"
       IsVpcPeered = "lightsail:IsVpcPeered"
       OpenInstancePublicPorts = "lightsail:OpenInstancePublicPorts"
@@ -14731,6 +14735,7 @@ output "actions" {
       UpdateLoadBalancerAttribute = "lightsail:UpdateLoadBalancerAttribute"
       UpdateRelationalDatabase = "lightsail:UpdateRelationalDatabase"
       UpdateRelationalDatabaseParameters = "lightsail:UpdateRelationalDatabaseParameters"
+      UpdateSubdomainAssociation = "lightsail:UpdateSubdomainAssociation"
     }
     logs = {
       AllActions = "logs:*"
@@ -25232,6 +25237,7 @@ output "actions" {
       ListTagsForResource = "workspaces-instances:ListTagsForResource"
       ListWorkspaceInstances = "workspaces-instances:ListWorkspaceInstances"
       ModifyVolume = "workspaces-instances:ModifyVolume"
+      ModifyWorkspaceInstance = "workspaces-instances:ModifyWorkspaceInstance"
       TagResource = "workspaces-instances:TagResource"
       UntagResource = "workspaces-instances:UntagResource"
     }
